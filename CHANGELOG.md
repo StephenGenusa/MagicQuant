@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.4.0+sg.1] - 2026-12-06
+
+Fork release on top of upstream 0.4.0: compare and fix-metadata subcommands, Windows portability, the rebuilt model card, `kl-score`, compare scoring fixes and degenerate-answer flags, and the Llama-3.2-1B end-to-end run fixes. Details below.
+
 ### Added (2026-11-01 — fork: compare report says why it exists)
 
 - **The report now opens with "Why this comparison exists."** Perplexity and
